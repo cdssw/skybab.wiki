@@ -2,7 +2,9 @@
 
 ### [스카이밥 랜딩페이지 주소](https://skybab.brandiup.com)
 
-### [스카이밥 랜딩페이지 주소 : 스토리보드1](https://skybab.brandiup.com/storyboard1.html)
+### [스카이밥 랜딩페이지 주소 : 스토리보드1-매장QR코드](https://skybab.brandiup.com/storyboard1.html?utm_source=store_qr&utm_medium=offline&utm_campaign=table_promo)
+
+### [스카이밥 랜딩페이지 주소 : 스토리보드1-네이버플레이스](https://skybab.brandiup.com/storyboard1.html?utm_source=naver_map&utm_medium=online&utm_campaign=naver_place_homepage)
 
 ### 랜딩페이지 요구사항
 1. 랜딩페이지를 통한 유입 10% 할인쿠폰 제공
