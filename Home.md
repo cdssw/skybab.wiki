@@ -25,6 +25,6 @@
 
 
 ### 랜딩페이지 참고 자료 주소
-[랜딩페이지 관련 참고 자료](https://brunch.co.kr/@jaeywriter/119)
-[랜딩페이지에서 간과하기 쉬운 부분들](https://m.blog.naver.com/fcsn/222301261726)
-[SEO 관련](https://m.blog.naver.com/PostView.naver?blogId=fcsn&logNo=222296045035&navType=by)
+* [랜딩페이지 관련 참고 자료](https://brunch.co.kr/@jaeywriter/119)
+* [랜딩페이지에서 간과하기 쉬운 부분들](https://m.blog.naver.com/fcsn/222301261726)
+* [SEO 관련](https://m.blog.naver.com/PostView.naver?blogId=fcsn&logNo=222296045035&navType=by)
